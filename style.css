@@ -1,0 +1,425 @@
+:root {
+    --main-color: #9C0000;
+    --black: #13131a;
+    --bg: #F70000;
+    --border: 0.1rem solid rgba(255,255,255,0.3);
+    font-size: 11px;
+}
+
+
+* {
+margin: 0;
+padding: 0;
+outline: none;
+border: none;
+text-decoration: none;
+text-transform: capitalize;
+transition: 0.2s linear;
+font-family: "Playfair Display", serif;
+}
+
+body {
+    background-color: var(--black);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+      background: var(--black);
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom:1.5rem;
+
+}
+
+.header section .logo-1 img {
+    width: 100px;
+    height: auto;
+    display: block; 
+    animation: logoGiro 1.5s ease-in-out;
+}
+
+@keyframes logoGiro {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.navbar a {
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.navbar a:hover {
+    color: var(--bg);
+    border-bottom: var(--border);
+    padding-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.icons img {
+    margin: 1rem;
+    filter: brightness(0) invert(1);
+    border-radius: 5px;
+    cursor: pointer;   
+}
+
+.icons img:hover {
+    transform: scale(1.3);
+}
+
+
+
+.home-container {
+    background: url("./img/logo-3.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    margin-top: 0;
+
+    position: relative;
+}
+
+.home-container::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(1, 0, 0, 0.39);
+}
+
+.home-container section {
+    display: flex;
+    align-items: center;  
+}
+
+.home-container .content  {
+  max-width: 60rem;
+  padding-top: 35rem;
+  transform: translateX(-90px);
+}
+
+.content h3 {
+    color: #fff;
+    font-size: 3rem;
+}
+
+.content p {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 100;
+    line-height: 1.8;
+    padding: 1rem 0;
+}
+
+.title {
+    font-size: 4rem;
+    color: var(--main-color);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+.title span {
+    color: #fff;
+    text-transform: uppercase;
+}
+
+
+.container-image img {
+  width: 380px;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  
+}
+
+.about .row {
+  display: flex;
+  align-items: center;
+  background-color: var(--black);
+  gap: 1.5rem;
+}
+
+.about .row .content {
+    padding: 2rem;
+}
+
+.about .row .content h3 {
+    font-size: 3rem;
+    color: #fff; 
+}
+
+.about .row .content p {
+    font-size: 1.6rem;
+    color: #fff;
+    padding: 1rem 0;
+    line-height: 1.9rem;
+}
+
+.Products .box-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.Products .box {
+    background: #1f1f1f;
+    border: var(--border);
+    border-radius: 10px;
+    text-align: center;
+    padding: 2rem;
+    overflow: hidden;
+}
+
+.Products .box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.4s;
+}
+
+.Products .box:hover img {
+    transform: scale(1.08);
+}
+
+.Products .box h3 {
+    color: #fff;
+    font-size: 2rem;
+    margin: 1.5rem 0;
+}
+
+.Products .price {
+    color: #fff;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+}
+
+.Products .price span {
+    font-size: 1.5rem;
+    text-decoration: line-through;
+    color: #999;
+}
+
+
+.diferenciais {
+    width: 90%;
+    margin: 5rem auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+
+.diferencial-card {
+
+    background: #fff;
+    padding: 2rem;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    transition: .3s;
+}
+
+
+.diferencial-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+.diferencial-card span {
+
+    font-size: 3rem;
+
+}
+
+
+.diferencial-card h3 {
+
+    margin: 1rem 0;
+
+    font-size: 1.4rem;
+
+    color: #5a2d0c;
+
+}
+
+
+.diferencial-card p {
+
+    color: #666;
+
+    line-height: 1.6;
+
+}
+
+
+.contato {
+
+    background: var(--border);
+
+    color: white;
+
+    padding: 4rem 8%;
+
+    text-align: center;
+
+}
+
+
+.contato-info h2 {
+
+    font-size: 2.5rem;
+
+    margin-bottom: 1rem;
+
+}
+
+
+.contato-info p {
+
+    font-size: 1.1rem;
+
+    margin-bottom: 3rem;
+
+}
+
+
+
+.contato-cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 2rem;
+
+}
+
+
+
+.contato-card {
+
+    background: rgba(255,255,255,0.1);
+
+    padding: 2rem;
+
+    border-radius: 15px;
+
+    transition: .3s;
+
+}
+
+.contato-card:hover {
+
+    transform: translateY(-8px);
+
+}
+
+
+
+.contato-card span {
+
+    font-size: 2.5rem;
+
+}
+
+
+
+.contato-card h3 {
+
+    margin: 1rem 0;
+
+}
+
+
+footer {
+
+    background: var(--main-color);
+
+    color:white;
+
+    text-align:center;
+
+    padding:1.5rem;
+
+}
+
+
+.btn {
+  background: var(--main-color);
+  color: #fff;
+  padding: 1rem 3rem;
+  font-size: 1.7rem;
+  cursor: pointer;
+  border-radius: 1;
+  margin-top: 1rem;
+  display: inline-block;
+  border-radius: 5px;
+
+  animation: pulseButton 2s ease-in-out infinite;
+}
+
+@keyframes pulseButton {
+    0% {
+        transform: translateY(0) scale(1);
+    }
+
+    25% {
+        transform: translateY(-4px) scale(1.04);
+    }
+
+    50% {
+        transform: translateY(0) scale(1);
+    }
+
+    75% {
+        transform: translateY(-2px) scale(1.02);
+    }
+
+    100% {
+        transform: translateY(0) scale(1);
+    }
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(247, 0, 0, 0.6);
+}
